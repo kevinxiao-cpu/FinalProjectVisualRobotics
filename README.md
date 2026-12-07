@@ -7,10 +7,10 @@ Dataset: I have the extracted frames from the first 40 minutes from a video of t
 Hyperparameters and Model: Ultralytics 'YOLO11n' trained for 15 epochs ('imgsz=320', 'batch=2', total training time: '70.76s').
 
 # Training and Validation Performance Metrics
-*Training Losses (Epoch 15):
-*Box Loss ('box_loss'): '1.943'
-*Classification Loss ('cls_loss'): '1.839'
-*Distribution Focal Loss ('dfl_loss'): '1.357'
+Training Losses (Epoch 15):
+Box Loss ('box_loss'): '1.943'
+Classification Loss ('cls_loss'): '1.839'
+Distribution Focal Loss ('dfl_loss'): '1.357'
 Validation Summary (10 images, 13 instances):
 Precision = '0.210' (21.0%),
 Recall = '0.567' (56.7%),
