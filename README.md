@@ -26,4 +26,4 @@ In this repository, I included documentation that consisted of outputs that cove
 * Precision = 0.210 (21.0%),
 * Recall = 0.567 (56.7%),
 * mAP50 = 0.295 (29.5%),
-mAP50-95 = 0.122 (12.2%)
+* mAP50-95 = 0.122 (12.2%)
