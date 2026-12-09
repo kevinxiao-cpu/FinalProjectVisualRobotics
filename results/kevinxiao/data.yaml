@@ -1,0 +1,16 @@
+task: detect
+name: the_crazy_taxi_dataset
+description: Street-level arcade driving scenes on urban roads, with taxi drivers, buses, and semi trucks annotated for object detection in a 3D game environment.
+bytes: 2320575
+url: https://platform.ultralytics.com/kevin-xiao/datasets/thecrazytaxidataset
+version: latest
+created_at: "2026-11-12T02:32:01.150Z"
+updated_at: "2026-11-16T17:53:42.370Z"
+names:
+  0: human
+  1: bus
+  2: semi
+train: images/train
+val: images/val
+hash: "9609dc33"
+complete: true
