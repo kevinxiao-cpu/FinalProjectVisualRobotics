@@ -1,12 +1,12 @@
-# Dataset Preparation and the YOLO11n Training Results:
-In this repository, I included documentation that consisted of outputs that cover the Raspberry Pi (RPi) setup and the ROS 2 installation, as well with the folder structure ('PrepareTheDataScreenshot'), dataset configuration ('data.yaml'), and the training results in YOLO11n ('results.png', 'results.csv', and 'Training YOLO.png').
+# Initial Baseline Dataset Preparation and the YOLO11n Training Results:
+In this repository, I included the initial baseline run documentation that consisted of outputs that cover the Raspberry Pi (RPi) setup and the ROS 2 installation, as well with the folder structure ('PrepareTheDataScreenshot'), dataset configuration ('data.yaml'), and the training results in YOLO11n ('results.png', 'results.csv', and 'Training YOLO.png').
 
-# Configuration of Dataset and Training
+# Initial Baseline Configuration of Dataset and Training
 * Classes: '0: human', '1: bus', '2: semi'
 * Dataset: I have the extracted frames from the first 40 minutes from a video of the Crazy Taxi game.
 * Hyperparameters and Model: Ultralytics 'YOLO11n' trained for 15 epochs ('imgsz=320', 'batch=2', total training time: '70.76s').
 
-# Training and Validation Performance Metrics
+# Initial Baseline Training and Validation Performance Metrics
 * Epoch 15 (Training Losses):
 * train/box_loss (Box Loss): 1.943
 * train/cls_loss (Classification Loss): 1.839
