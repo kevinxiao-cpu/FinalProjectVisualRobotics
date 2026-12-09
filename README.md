@@ -1,5 +1,5 @@
 # Dataset Preparation and the YOLO11n Training Results:
-In this repository, I included documentation that consists of outputs that cover the Raspberry Pi (RPi) setup and the ROS 2 installation, as well with the folder structure ('PrepareTheDataScreenshot'), dataset configuration ('data.yaml'), and the training results in YOLO11n ('results.png', 'results.csv', and 'Training YOLO.png').
+In this repository, I included documentation that consisted of outputs that cover the Raspberry Pi (RPi) setup and the ROS 2 installation, as well with the folder structure ('PrepareTheDataScreenshot'), dataset configuration ('data.yaml'), and the training results in YOLO11n ('results.png', 'results.csv', and 'Training YOLO.png').
 
 # Configuration of Dataset and Training
 * Classes: '0: human', '1: bus', '2: semi'
